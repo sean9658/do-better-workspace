@@ -36,8 +36,13 @@ Claude에게:
 
 ## 환경 세팅 (처음이라면)
 
-VS Code · Git · Python(Anaconda) · Node.js · Claude Code 설치 순서는
-`00-system/03-guides/` 폴더의 세팅 가이드를 참고하세요.
+VS Code · Git · Python(Anaconda) · Node.js · Claude Code가 필요합니다. 공식 다운로드:
+
+- Claude Code 설치 안내: https://code.claude.com/docs/en/setup
+- VS Code: https://code.visualstudio.com/download
+- Node.js(LTS): https://nodejs.org/en/download
+- Anaconda(파이썬): https://www.anaconda.com/download
+- Git for Windows: https://git-scm.com/downloads/win
 
 ## 폴더 구조
 
