@@ -70,3 +70,6 @@ data/
 .obsidian/graph.json
 .obsidian/.obsidian/
 .obsidian/*.base
+
+# 예외: 공유용 사용설명서는 배포에 포함 (위 *.docx 규칙보다 우선)
+!00-system/03-guides/*.docx
