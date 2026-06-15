@@ -1,0 +1,72 @@
+# ===== Do Better Workspace 공유용 템플릿 .gitignore =====
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code local settings (per-user)
+.claude/settings.local.json
+
+# Node / scripts
+node_modules/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.python-version
+
+# Secrets (인증키·비밀번호는 절대 커밋하지 않음)
+.env
+.env.local
+*.key
+*.pem
+_SECURITY/
+
+# 연락처·계정·평문 비밀번호 (PII·대외비)
+09-연락처·계정/
+ID·PW.md
+
+# Temp / work
+00-inbox/*.tmp
+.playwright-mcp/
+.cache/
+
+# ===== 데이터 원본·바이너리 (무겁고 대외비 — git 비추적) =====
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.csv
+*.pdf
+*.zip
+*.7z
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pptx
+*.pptm
+*.docx
+*.docm
+*.hwp
+
+# 생성된 산출물·원본 데이터·실행파일
+output/
+data/
+*.exe
+*.msi
+*.dmg
+
+# Obsidian 로컬 편집 상태
+.obsidian/workspace.json
+.obsidian/graph.json
+.obsidian/.obsidian/
+.obsidian/*.base
